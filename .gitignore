@@ -1,0 +1,19 @@
+# Datos y pesos pesados
+data/datasets/*
+!data/datasets/.gitkeep
+data/tramos/*
+!data/tramos/.gitkeep
+modelos/pesos/*
+!modelos/pesos/.gitkeep
+
+# Resultados y salidas
+outputs/*
+!outputs/.gitkeep
+
+# Cachés y entornos
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.cache
+.DS_Store

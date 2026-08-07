@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  seminario:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ../data:/app/data
+      - ../modelos:/app/modelos
+      - ../outputs:/app/outputs
+    command: python scripts/predecir_y_profundidad.py
